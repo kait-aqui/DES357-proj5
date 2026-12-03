@@ -13,6 +13,8 @@
 
           this.el.addEventListener('markerFound', function() {
             thingy.removeAttribute('animation__pop');
+
+            thingy.setAttribute('visible', true);
             thingy.setAttribute('animation__pop');
           });
 
@@ -29,16 +31,21 @@
       <!-- Front Cover -->
       <a-marker registerEvent type="pattern" url="assets/pattern-front_cover.patt">
         
-        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
+        <!-- Parent Entity: Handles position in relation to marker -->
         <a-entity position="0 -2 0">
             
+          <!-- Child Entity: Tilts the text flat to face the camera-->
+          <a-entity rotation="-90 0 0">
+
             <!-- Main Text -->
             <a-text value="Front cover!!" 
                     align="center" 
                     color="#000000" 
-                    scale="1 1 1"
+                    scale="2 2 2"
                     side="double">
             </a-text>
+
+          </a-entity>
           
         </a-entity>
 
