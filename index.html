@@ -81,19 +81,20 @@
       <!-- Spread 2 -->
        <a-marker registerEvent type="pattern" url="assets/pattern-spread_2.patt">
         
-        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine"
-                  animation__spin="property: rotation; to: 0 360 0; loop: true; dur: 3000; easing: linear">
-          
-          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
-          <a-entity rotation="-90 0 0">
+        <!-- Parent Entity: Handles position in relation to marker + hopping motion -->
+        <a-entity class="thingy" 
+                  position="0 7 0"
+                  animation__hop="property: position; from: 0 7 0; to: 0 8 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
             
+          <!-- Child Entity: Tilts the text flat to face the camera-->
+          <a-entity rotation="-90 0 0">
+
             <!-- Main Text -->
-            <a-text value="Spread 2!!" 
-                    align="center" 
-                    color="#00FF88" 
-                    scale="2 2 2"
+            <a-text value="You reach an impasse.\n\n\nTake pictures on the way home?\n\nExplore some more?" 
+                    align="left" 
+                    lineHeight="20"
+                    color="#000000" 
+                    scale="1 1 1"
                     side="double">
             </a-text>
 
