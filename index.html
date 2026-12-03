@@ -32,14 +32,15 @@
       <a-marker registerEvent type="pattern" url="assets/pattern-front_cover.patt">
         
         <!-- Parent Entity: Handles position in relation to marker -->
-        <a-entity position="0 -2 0">
+        <a-entity position="0 -1 0">
             
           <!-- Child Entity: Tilts the text flat to face the camera-->
           <a-entity rotation="-90 0 0">
 
             <!-- Main Text -->
-            <a-text value="Front cover!!" 
-                    align="center" 
+            <a-text value="Deadlines for your photography class loom over you." 
+                    align="left" 
+                    wrapCount="40"
                     color="#000000" 
                     scale="2 2 2"
                     side="double">
